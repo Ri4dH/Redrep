@@ -6,7 +6,9 @@
 
 No account. No sign-in. No ads. No tracking. Nothing to buy.
 
-**[Get Redrep on the App Store](https://apps.apple.com/app/redrep/id6833754201)** (iPhone, iOS 15.5 or later)
+<a href="https://apps.apple.com/app/redrep/id6833754201"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="54"></a>
+
+For iPhone, iOS 15.5 or later.
 
 <p>
   <img src="assets/redrep/squat.gif" alt="Redrep's code-drawn barbell squat: a side-view figure with the quads and glutes in red, cued Brace, Lower, Drive up" width="360">
