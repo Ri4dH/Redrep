@@ -6,6 +6,8 @@
 
 No account. No sign-in. No ads. No tracking. Nothing to buy.
 
+**[Get Redrep on the App Store](https://apps.apple.com/app/redrep/id6833754201)** (iPhone, iOS 15.5 or later)
+
 <p>
   <img src="assets/redrep/squat.gif" alt="Redrep's code-drawn barbell squat: a side-view figure with the quads and glutes in red, cued Brace, Lower, Drive up" width="360">
   <img src="assets/redrep/redline.gif" alt="The Redline gauge filling to 86, Tough" width="420">
@@ -72,9 +74,8 @@ from an AI provider you choose, and that provider may charge you for it.
 
 ## Status
 
-Redrep is not in the App Store yet. Until it is, you can build it yourself (below).
-
-Still to do before the first release: the store listing.
+Version 1.0 is out on the [App Store](https://apps.apple.com/app/redrep/id6833754201), free. You
+can also build it yourself (below).
 
 ## Build it yourself
 
